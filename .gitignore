@@ -1,0 +1,9 @@
+*.exe
+*.out
+*.json
+*.o
+*.so
+*.a
+*.lib
+*.dll
+*.log
